@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Sullivan",
+    "age": 49,
+    "address": {
+        "street": "Irwin Dale",
+        "city": "Lake Melissa",
+        "state": "Kentucky",
+        "zip": "89282"
+    },
+    "contact": {
+        "phone": "001-337-545-0297x763",
+        "servicePhone": "800766140"
+    },
+    "birthday": "1976-24-08",
+    "ip": "41.155.176.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality term friend structure wear hotel simply. Amount prove pattern manager coach store. Truth anyone per everything strong.",
+        "bio": "Part wear adult Democrat surface bag. From vote as four agree throughout place determine. Girl mission reality those onto wall paper support."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
