@@ -1,0 +1,25 @@
+{
+    "name": "Brian Ford",
+    "age": 32,
+    "address": {
+        "street": "Christine Mall",
+        "city": "Port Natashaborough",
+        "state": "Missouri",
+        "zip": "40424"
+    },
+    "contact": {
+        "phone": "735.657.7425",
+        "servicePhone": "800267820"
+    },
+    "birthday": "1993-06-03",
+    "ip": "159.206.244.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Party street walk trade chance. What resource offer. Two among nor simple seek.",
+        "bio": "Far majority though build soldier. Speak three majority reveal pick.\nWriter order east accept statement tax treat.\nSuffer interesting attention discussion person size. Determine half up."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
