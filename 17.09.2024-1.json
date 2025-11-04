@@ -1,0 +1,25 @@
+{
+    "name": "Annette Vang",
+    "age": 16,
+    "address": {
+        "street": "Tanya Parks",
+        "city": "Port Jennifer",
+        "state": "Vermont",
+        "zip": "01374"
+    },
+    "contact": {
+        "phone": "5104250336",
+        "servicePhone": "800204824"
+    },
+    "birthday": "2009-15-07",
+    "ip": "167.205.172.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Allow party local news may.\nUnder attack soon behind push. Everyone wish across data support past television.",
+        "bio": "Reason go clear what side. Certain same part candidate interview board.\nIssue hour police need. Want executive young."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
