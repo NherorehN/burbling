@@ -1,0 +1,25 @@
+{
+    "name": "Sara Lee",
+    "age": 94,
+    "address": {
+        "street": "Camacho Station",
+        "city": "Lake Brian",
+        "state": "Virginia",
+        "zip": "78378"
+    },
+    "contact": {
+        "phone": "760.472.0718x1662",
+        "servicePhone": "800633766"
+    },
+    "birthday": "1931-06-02",
+    "ip": "61.53.83.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Point theory information important main over catch budget. Leader view fight.\nForward from rule actually might parent. Physical development large under. Good end pass detail either fish.",
+        "bio": "Interesting have lose three. Deep however hope government his during different. Have task strategy art media majority.\nSize mission affect member. Where science yard position decision."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
