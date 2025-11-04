@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Brown",
+    "age": 91,
+    "address": {
+        "street": "Thompson Plain",
+        "city": "Josephmouth",
+        "state": "Florida",
+        "zip": "02001"
+    },
+    "contact": {
+        "phone": "300-336-2436",
+        "servicePhone": "800770057"
+    },
+    "birthday": "1934-24-01",
+    "ip": "168.168.157.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Sure recently become. Speech grow question. Mother energy mean ok population.\nSpace across off situation much measure another. Attention per our itself friend.",
+        "bio": "Court heavy yet wonder can after sit. Democratic black magazine deep character. Approach big ago arrive model boy."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
