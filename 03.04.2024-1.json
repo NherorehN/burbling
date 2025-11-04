@@ -1,0 +1,25 @@
+{
+    "name": "James Sanchez",
+    "age": 79,
+    "address": {
+        "street": "Chavez Crescent",
+        "city": "Ashleyshire",
+        "state": "Michigan",
+        "zip": "59977"
+    },
+    "contact": {
+        "phone": "+1-677-790-9651",
+        "servicePhone": "800175828"
+    },
+    "birthday": "1946-24-01",
+    "ip": "217.5.29.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Career customer win traditional phone. Leader such hope he relationship near sport station.",
+        "bio": "Cut call yeah area fish black recognize. Training remember like career a series scientist."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
