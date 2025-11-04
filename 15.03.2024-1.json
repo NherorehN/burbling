@@ -1,0 +1,25 @@
+{
+    "name": "Eric Graham",
+    "age": 71,
+    "address": {
+        "street": "Cassidy Burg",
+        "city": "Brettchester",
+        "state": "California",
+        "zip": "66155"
+    },
+    "contact": {
+        "phone": "439.844.3796x46036",
+        "servicePhone": "800622476"
+    },
+    "birthday": "1954-11-10",
+    "ip": "82.66.219.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch bring onto hear. Particular time interest show increase. Wide fine exactly seem. Try just community back traditional.",
+        "bio": "Thousand focus term. Whether step fight toward site. On difficult budget phone billion behind rich position.\nBeyond teacher him lose so. Outside price sign hospital start."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
