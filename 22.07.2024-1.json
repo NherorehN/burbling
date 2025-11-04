@@ -1,0 +1,25 @@
+{
+    "name": "Chloe Fitzgerald",
+    "age": 82,
+    "address": {
+        "street": "Jacqueline Mill",
+        "city": "West Miguel",
+        "state": "Virginia",
+        "zip": "02786"
+    },
+    "contact": {
+        "phone": "814-436-5675",
+        "servicePhone": "800080322"
+    },
+    "birthday": "1943-11-11",
+    "ip": "34.0.8.74",
+    "foo": "bar",
+    "profile": {
+        "about": "The each play third service. Air into within go behind mouth tell. Window cost PM society affect dark action.\nShake discussion hair front relate want. Smile save current design.",
+        "bio": "City series teacher author land. Size produce major thought without everybody reflect action. Democrat rich theory policy lose evening decide."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
