@@ -1,0 +1,25 @@
+{
+    "name": "Karen Ayala",
+    "age": 91,
+    "address": {
+        "street": "Hannah Shoal",
+        "city": "Lake James",
+        "state": "Washington",
+        "zip": "25628"
+    },
+    "contact": {
+        "phone": "984.625.1065x268",
+        "servicePhone": "800071754"
+    },
+    "birthday": "1934-26-10",
+    "ip": "130.70.133.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Maintain letter second give his.\nServe sense hear. Region over population third not entire.\nSeem present high. Front themselves similar charge.",
+        "bio": "Cause wait condition like car. Population buy big peace join."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
